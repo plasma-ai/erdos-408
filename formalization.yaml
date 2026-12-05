@@ -13,11 +13,10 @@ project:
     L-functions (openai/math) and of the weighted dilation graph results
     (Yao Xu's totient-fibers-lean4).
   authors:
-    - "Jacob Parish"
+    - "Plasma AI"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Jacob Parish"
-    - "Andrew Turner"
+    - "Plasma AI"
 
 classification:
   arxiv: ["math.NT"]
